@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Luxe Hair Studio to book your appointment. Find our location, hours, and get in touch with our team.">
+    <meta name="keywords" content="book appointment, hair salon contact, salon location, hair salon hours">
+    <title>Contact Us | Luxe Hair Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">Luxe Hair Studio</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Book Your Appointment</h2>
+                    <p>Fill out the form below and we'll get back to you within 24 hours to confirm your appointment.</p>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Preferred Service</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="haircut">Hair Cut</option>
+                                <option value="color">Hair Coloring</option>
+                                <option value="highlights">Highlights/Balayage</option>
+                                <option value="styling">Styling/Blowout</option>
+                                <option value="treatment">Hair Treatment</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Additional Notes</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your hair goals or any special requests..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Request</button>
+                    </form>
+
+                    <div id="formSuccess" class="form-message success" style="display: none;">
+                        Thank you! Your appointment request has been received. We'll contact you within 24 hours to confirm.
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-wrapper">
+                    <div class="contact-info-card">
+                        <h3>Visit Us</h3>
+                        <p><strong>Luxe Hair Studio</strong><br>
+                        123 Main Street<br>
+                        Downtown, ST 12345</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>Get In Touch</h3>
+                        <p><strong>Phone:</strong> (555) 123-4567<br>
+                        <strong>Email:</strong> info@luxehairstudio.com</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>Hours</h3>
+                        <p>
+                            <strong>Tuesday - Friday:</strong> 9:00am - 7:00pm<br>
+                            <strong>Saturday:</strong> 9:00am - 5:00pm<br>
+                            <strong>Sunday - Monday:</strong> Closed
+                        </p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>Walk-Ins Welcome</h3>
+                        <p>While appointments are recommended for the best experience, we do accept walk-ins based on availability.</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>Parking</h3>
+                        <p>Free street parking available on Main Street and in the public lot behind our building.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <h2>Find Us</h2>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412648718453!2d-73.98731368459395!3d40.75889797932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Luxe Hair Studio</h4>
+                    <p>Your destination for exceptional hair care and styling.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Tuesday - Friday: 9am - 7pm<br>
+                    Saturday: 9am - 5pm<br>
+                    Sunday - Monday: Closed</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>123 Main Street<br>
+                    Downtown, ST 12345<br>
+                    (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Luxe Hair Studio. All rights reserved. | Website by <a href="https://rikwd.github.io/companyWebsite/" target="_blank">RiKA Web Development</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
